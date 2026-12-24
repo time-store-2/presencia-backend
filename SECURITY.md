@@ -2,7 +2,7 @@
 
 ## Signaler une faille
 Ouvre un signalement privé sur GitHub : onglet **Security › Report a vulnerability** du dépôt (time-store-2/presencia-backend).
-<!-- Adresse e-mail dédiée (security@…) : à fournir par Time. -->
+Ou écris à **toolk901@gmail.com** (objet : « Sécurité »).
 Merci de ne pas publier la faille avant qu'on l'ait corrigée.
 
 Donne si possible : ce que tu as trouvé, comment le reproduire, et l'impact.
